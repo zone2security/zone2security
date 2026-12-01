@@ -1,16 +1,19 @@
-## Hi there 👋
+# Welcome to Zone2Security 👋
 
-<!--
-**zone2security/zone2security** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Cybersecurity Professional | Linux Administration | IT & Networking
 
-Here are some ideas to get you started:
+## About Me
+Building a strong technical foundation in cybersecurity through hands-on projects, practical labs, and continuous learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of Focus
+- Linux & Windows Administration
+- Networking & IT Infrastructure
+- Cybersecurity & Ethical Hacking
+- Virtualization & Security Labs
+
+## My Portfolio
+Documenting practical projects, technical skills, and real-world problem-solving as I grow into a competent cybersecurity professional.
+
+---
+
+**Zone2Security | Learn. Practice. Secure.**
